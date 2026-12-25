@@ -1,9 +1,9 @@
 {
   "title": "基于长周期面波的全球震动事件监测",
-  "generated_at": "2026-12-24T21:42:33Z",
-  "last_run_at": "2026-12-24T21:42:32Z",
-  "latest_batch": "20261224T210000Z",
-  "current_run_started_at": "2026-12-24T21:20:09Z",
+  "generated_at": "2026-12-25T01:45:12Z",
+  "last_run_at": "2026-12-25T01:45:12Z",
+  "latest_batch": "20261225T000000Z",
+  "current_run_started_at": "2026-12-25T00:20:09Z",
   "latest_status": "complete",
   "list_days": 7,
   "stale_after_hours": 6,
@@ -25,13 +25,13 @@
   },
   "diagnostic_only": true,
   "event_deduplication": true,
-  "last_successful_data_slot_utc": "2026-12-24T21:00:00Z",
-  "last_successful_run_at": "2026-12-24T21:42:32Z",
-  "latest_attempt_at": "2026-12-24T21:20:09Z",
+  "last_successful_data_slot_utc": "2026-12-25T00:00:00Z",
+  "last_successful_run_at": "2026-12-25T01:45:12Z",
+  "latest_attempt_at": "2026-12-25T00:20:09Z",
   "processing_status": "complete",
   "publication_status": "pending",
-  "last_successful_publication_at": "2026-12-24T18:57:38Z",
-  "runtime_health_observed_at": "2026-12-24T21:42:33Z",
+  "last_successful_publication_at": "2026-12-24T22:00:36Z",
+  "runtime_health_observed_at": "2026-12-25T01:45:12Z",
   "review_settings": {
     "enabled": true,
     "repository": "junxie01/swed",
@@ -28854,6 +28854,503 @@
       ]
     },
     {
+      "id": "SWED_EVENT_V5_16651cde382fa6b5f8aa",
+      "event_id": "SWED_EVENT_V5_16651cde382fa6b5f8aa",
+      "representative_member_id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0004",
+      "origin_time_utc": "2026-12-24T22:19:20Z",
+      "latitude": 14.0,
+      "longitude": 57.75,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 30,
+      "periods_s": [
+        30
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_16651cde382fa6b5f8aa/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 4.878448647962695,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W013_ROUTEB_0004"
+      ],
+      "magnitude_min": 4.878448647962695,
+      "magnitude_max": 4.878448647962695,
+      "usgs_match": {
+        "status": "unmatched",
+        "matched": false,
+        "match_count": 0,
+        "strict_match_count": 0,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "USGS范围内无时空对应；不是新事件确认",
+        "id": null,
+        "url": null,
+        "magnitude": null,
+        "mag_type": null,
+        "event_type": null,
+        "time_utc": null,
+        "time_delta_s": null,
+        "distance_km": null,
+        "best_broad_id": null,
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
+    {
+      "id": "SWED_EVENT_V5_20c4fd8047d3c6c57a4d",
+      "event_id": "SWED_EVENT_V5_20c4fd8047d3c6c57a4d",
+      "representative_member_id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0005",
+      "origin_time_utc": "2026-12-24T20:58:20Z",
+      "latitude": -56.25,
+      "longitude": -142.25,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 50,
+      "periods_s": [
+        30,
+        50
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_20c4fd8047d3c6c57a4d/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 4.979733649160752,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30,
+        50
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W013_ROUTEB_0001",
+        "20261225T000000Z_20261224_T050_W012_ROUTEB_0005"
+      ],
+      "magnitude_min": 4.975141354201735,
+      "magnitude_max": 4.984325944119769,
+      "usgs_match": {
+        "status": "unmatched",
+        "matched": false,
+        "match_count": 0,
+        "strict_match_count": 0,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "USGS范围内无时空对应；不是新事件确认",
+        "id": null,
+        "url": null,
+        "magnitude": null,
+        "mag_type": null,
+        "event_type": null,
+        "time_utc": null,
+        "time_delta_s": null,
+        "distance_km": null,
+        "best_broad_id": null,
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30,
+        50
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
+    {
+      "id": "SWED_EVENT_V5_d8767f8991a4c02a01bc",
+      "event_id": "SWED_EVENT_V5_d8767f8991a4c02a01bc",
+      "representative_member_id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0001",
+      "origin_time_utc": "2026-12-24T17:35:20Z",
+      "latitude": -31.25,
+      "longitude": 58.75,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 50,
+      "periods_s": [
+        30,
+        50
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_d8767f8991a4c02a01bc/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 5.034245862849193,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30,
+        50
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W012_ROUTEB_0004",
+        "20261225T000000Z_20261224_T050_W012_ROUTEB_0001"
+      ],
+      "magnitude_min": 5.032657106641947,
+      "magnitude_max": 5.035834619056439,
+      "usgs_match": {
+        "status": "matched_strict",
+        "matched": true,
+        "match_count": 1,
+        "strict_match_count": 1,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "事后目录对应；不是波形真实性确认",
+        "id": "us7000u8cg",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg",
+        "magnitude": 5.0,
+        "mag_type": "mb",
+        "event_type": "earthquake",
+        "time_utc": "2026-12-24T17:35:11Z",
+        "time_delta_s": 8.964,
+        "distance_km": 31.788,
+        "best_broad_id": "us7000u8cg",
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30,
+        50
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
+    {
+      "id": "SWED_EVENT_V5_108e6177bbd2e9526a93",
+      "event_id": "SWED_EVENT_V5_108e6177bbd2e9526a93",
+      "representative_member_id": "20261225T000000Z_20261224_T100_W012_ROUTEB_0004",
+      "origin_time_utc": "2026-12-24T17:00:00Z",
+      "latitude": -5.5,
+      "longitude": 153.25,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 100,
+      "periods_s": [
+        30,
+        50,
+        100
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_108e6177bbd2e9526a93/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 5.014456866664503,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30,
+        50
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W012_ROUTEB_0001",
+        "20261225T000000Z_20261224_T050_W012_ROUTEB_0003"
+      ],
+      "magnitude_min": 4.995000458257041,
+      "magnitude_max": 5.033913275071965,
+      "usgs_match": {
+        "status": "matched_strict",
+        "matched": true,
+        "match_count": 1,
+        "strict_match_count": 1,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "事后目录对应；不是波形真实性确认",
+        "id": "us7000u8cb",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
+        "magnitude": 5.1,
+        "mag_type": "mww",
+        "event_type": "earthquake",
+        "time_utc": "2026-12-24T16:59:57Z",
+        "time_delta_s": 2.808,
+        "distance_km": 116.439,
+        "best_broad_id": "us7000u8cb",
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30,
+        50
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T100_W012_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
+    {
       "id": "SWED_EVENT_V5_4a993810abc4f7af557e",
       "event_id": "SWED_EVENT_V5_4a993810abc4f7af557e",
       "representative_member_id": "20261224T180000Z_20261224_T100_W009_ROUTEB_0001",
@@ -28922,15 +29419,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-24T00:00:00Z",
             "query_end_utc": "2026-12-25T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:59:13Z",
-            "coverage_end_utc": "2026-12-24T21:59:13Z",
-            "sha256": "bd7ce9ead68b5eb13af9b53953df245e20fbfad082e1ce7975823623f61177b1"
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:59:13Z",
-        "last_attempted_at": "2026-12-24T21:59:13Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -28949,11 +29446,11 @@
       },
       "mechanism": {
         "schema_version": 1,
-        "status": "pending",
+        "status": "blocked",
         "diagnostic_only": true,
         "physical_interpretation_allowed": false,
         "caption_zh": "试验性机制解 · 诊断结果",
-        "reason": "no_exact_job"
+        "job_key": "85499e7b78502ac1a7d7f6f41c8755aae2762e63b1f0027d6fc850bd5b3502f1"
       },
       "members": [
         {
@@ -29262,15 +29759,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-24T00:00:00Z",
             "query_end_utc": "2026-12-25T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:59:13Z",
-            "coverage_end_utc": "2026-12-24T21:59:13Z",
-            "sha256": "bd7ce9ead68b5eb13af9b53953df245e20fbfad082e1ce7975823623f61177b1"
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:59:13Z",
-        "last_attempted_at": "2026-12-24T21:59:13Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -29515,15 +30012,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-24T00:00:00Z",
             "query_end_utc": "2026-12-25T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:59:13Z",
-            "coverage_end_utc": "2026-12-24T21:59:13Z",
-            "sha256": "bd7ce9ead68b5eb13af9b53953df245e20fbfad082e1ce7975823623f61177b1"
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:59:13Z",
-        "last_attempted_at": "2026-12-24T21:59:13Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -29652,15 +30149,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -29850,15 +30347,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -30111,15 +30608,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -30243,15 +30740,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -30350,15 +30847,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -30471,15 +30968,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -30807,15 +31304,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -30956,15 +31453,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -31467,15 +31964,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -31626,15 +32123,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -31887,15 +32384,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -31994,15 +32491,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -32203,15 +32700,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -32354,15 +32851,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -32570,15 +33067,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -32739,15 +33236,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -33024,15 +33521,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -33136,15 +33633,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -33284,15 +33781,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -33428,15 +33925,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -33539,15 +34036,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -33761,15 +34258,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -33896,15 +34393,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -34124,15 +34621,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -34541,15 +35038,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -34670,15 +35167,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -34795,15 +35292,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -35355,15 +35852,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -35742,15 +36239,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -35846,15 +36343,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -35975,15 +36472,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -36200,15 +36697,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -36668,15 +37165,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -36796,7 +37293,7 @@
         "time_delta_s": 7.922,
         "distance_km": 55.037,
         "best_broad_id": "us7000u76p",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -36949,7 +37446,7 @@
         "time_delta_s": 3.794,
         "distance_km": 118.638,
         "best_broad_id": "us7000u76d",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -37065,7 +37562,7 @@
         "time_delta_s": 4.305,
         "distance_km": 51.155,
         "best_broad_id": "us7000u75e",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -37271,7 +37768,7 @@
         "time_delta_s": 3.218,
         "distance_km": 28.878,
         "best_broad_id": "us7000u6ya",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -37408,7 +37905,7 @@
         "time_delta_s": 18.635,
         "distance_km": 37.041,
         "best_broad_id": "us7000u6y7",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -37626,7 +38123,7 @@
         "time_delta_s": null,
         "distance_km": null,
         "best_broad_id": null,
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -106138,16 +106635,16 @@
     }
   ],
   "display_unit": "event",
-  "event_count": 576,
+  "event_count": 580,
   "magnitude_type": "M_eq",
   "magnitude_definition": "GCMT-equivalent waveform diagnostic estimate",
   "display_profile": "event_only_v1",
   "event_summary": {
     "catalogue_version": "realtime_local_criteria_v5",
-    "event_count": 576,
-    "multi_period_event_count": 353,
-    "magnitude_available_event_count": 465,
-    "event_figure_complete_count": 576,
+    "event_count": 580,
+    "multi_period_event_count": 356,
+    "magnitude_available_event_count": 469,
+    "event_figure_complete_count": 580,
     "event_figure_blocked_count": 0,
     "human_review_applied_event_count": 109,
     "human_review_stale_event_count": 0,
@@ -106156,18 +106653,515 @@
     "human_review_reject_event_count": 102,
     "human_review_needs_context_event_count": 1,
     "human_review_keep_separate_event_count": 0,
-    "usgs_event_count": 576,
-    "usgs_matched_strict_event_count": 336,
+    "usgs_event_count": 580,
+    "usgs_matched_strict_event_count": 338,
     "usgs_matched_broad_only_event_count": 59,
-    "usgs_unmatched_event_count": 181,
+    "usgs_unmatched_event_count": 183,
     "usgs_unmatched_to_usgs_scope_event_count": 0,
     "usgs_unavailable_event_count": 0,
     "local_criteria_v5_enabled": true,
     "legacy_history_certified": false,
     "legacy_history_event_count": 178,
-    "current_publishable_event_count": 398
+    "current_publishable_event_count": 402
   },
   "events": [
+    {
+      "id": "SWED_EVENT_V5_16651cde382fa6b5f8aa",
+      "event_id": "SWED_EVENT_V5_16651cde382fa6b5f8aa",
+      "representative_member_id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0004",
+      "origin_time_utc": "2026-12-24T22:19:20Z",
+      "latitude": 14.0,
+      "longitude": 57.75,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 30,
+      "periods_s": [
+        30
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_16651cde382fa6b5f8aa/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 4.878448647962695,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W013_ROUTEB_0004"
+      ],
+      "magnitude_min": 4.878448647962695,
+      "magnitude_max": 4.878448647962695,
+      "usgs_match": {
+        "status": "unmatched",
+        "matched": false,
+        "match_count": 0,
+        "strict_match_count": 0,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "USGS范围内无时空对应；不是新事件确认",
+        "id": null,
+        "url": null,
+        "magnitude": null,
+        "mag_type": null,
+        "event_type": null,
+        "time_utc": null,
+        "time_delta_s": null,
+        "distance_km": null,
+        "best_broad_id": null,
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
+    {
+      "id": "SWED_EVENT_V5_20c4fd8047d3c6c57a4d",
+      "event_id": "SWED_EVENT_V5_20c4fd8047d3c6c57a4d",
+      "representative_member_id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0005",
+      "origin_time_utc": "2026-12-24T20:58:20Z",
+      "latitude": -56.25,
+      "longitude": -142.25,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 50,
+      "periods_s": [
+        30,
+        50
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_20c4fd8047d3c6c57a4d/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 4.979733649160752,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30,
+        50
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W013_ROUTEB_0001",
+        "20261225T000000Z_20261224_T050_W012_ROUTEB_0005"
+      ],
+      "magnitude_min": 4.975141354201735,
+      "magnitude_max": 4.984325944119769,
+      "usgs_match": {
+        "status": "unmatched",
+        "matched": false,
+        "match_count": 0,
+        "strict_match_count": 0,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "USGS范围内无时空对应；不是新事件确认",
+        "id": null,
+        "url": null,
+        "magnitude": null,
+        "mag_type": null,
+        "event_type": null,
+        "time_utc": null,
+        "time_delta_s": null,
+        "distance_km": null,
+        "best_broad_id": null,
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30,
+        50
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
+    {
+      "id": "SWED_EVENT_V5_d8767f8991a4c02a01bc",
+      "event_id": "SWED_EVENT_V5_d8767f8991a4c02a01bc",
+      "representative_member_id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0001",
+      "origin_time_utc": "2026-12-24T17:35:20Z",
+      "latitude": -31.25,
+      "longitude": 58.75,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 50,
+      "periods_s": [
+        30,
+        50
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_d8767f8991a4c02a01bc/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 5.034245862849193,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30,
+        50
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W012_ROUTEB_0004",
+        "20261225T000000Z_20261224_T050_W012_ROUTEB_0001"
+      ],
+      "magnitude_min": 5.032657106641947,
+      "magnitude_max": 5.035834619056439,
+      "usgs_match": {
+        "status": "matched_strict",
+        "matched": true,
+        "match_count": 1,
+        "strict_match_count": 1,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "事后目录对应；不是波形真实性确认",
+        "id": "us7000u8cg",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg",
+        "magnitude": 5.0,
+        "mag_type": "mb",
+        "event_type": "earthquake",
+        "time_utc": "2026-12-24T17:35:11Z",
+        "time_delta_s": 8.964,
+        "distance_km": 31.788,
+        "best_broad_id": "us7000u8cg",
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30,
+        50
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W013_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W013_ROUTEB_0005",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
+    {
+      "id": "SWED_EVENT_V5_108e6177bbd2e9526a93",
+      "event_id": "SWED_EVENT_V5_108e6177bbd2e9526a93",
+      "representative_member_id": "20261225T000000Z_20261224_T100_W012_ROUTEB_0004",
+      "origin_time_utc": "2026-12-24T17:00:00Z",
+      "latitude": -5.5,
+      "longitude": 153.25,
+      "status": "provisional",
+      "reason": "",
+      "location_stage": "refined",
+      "period_s": 100,
+      "periods_s": [
+        30,
+        50,
+        100
+      ],
+      "batch": "20261225T000000Z",
+      "diagnostic_only": true,
+      "catalogue_version": "realtime_local_criteria_v5",
+      "context_representative_status": "context_complete",
+      "figures": [
+        "events/SWED_EVENT_V5_108e6177bbd2e9526a93/event_summary_20261017.webp"
+      ],
+      "event_figure_status": "complete",
+      "event_figure_reason": "",
+      "magnitude": 5.014456866664503,
+      "magnitude_type": "M_eq",
+      "magnitude_status": "diagnostic_in_range",
+      "magnitude_reason": "median_of_own_rule_passing_period_representatives",
+      "magnitude_periods_used": [
+        30,
+        50
+      ],
+      "magnitude_member_ids_used": [
+        "20261225T000000Z_20261224_T030_W012_ROUTEB_0001",
+        "20261225T000000Z_20261224_T050_W012_ROUTEB_0003"
+      ],
+      "magnitude_min": 4.995000458257041,
+      "magnitude_max": 5.033913275071965,
+      "usgs_match": {
+        "status": "matched_strict",
+        "matched": true,
+        "match_count": 1,
+        "strict_match_count": 1,
+        "ambiguity": false,
+        "strict_ambiguity": false,
+        "reason": "事后目录对应；不是波形真实性确认",
+        "id": "us7000u8cb",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
+        "magnitude": 5.1,
+        "mag_type": "mww",
+        "event_type": "earthquake",
+        "time_utc": "2026-12-24T16:59:57Z",
+        "time_delta_s": 2.808,
+        "distance_km": 116.439,
+        "best_broad_id": "us7000u8cb",
+        "query_status": "complete",
+        "scope": {
+          "strict_time_tolerance_s": 120.0,
+          "strict_distance_tolerance_km": 200.0,
+          "broad_time_tolerance_s": 1800.0,
+          "broad_distance_tolerance_km": 1000.0
+        },
+        "source": "USGS FDSN event service; all event types; no minimum magnitude",
+        "source_snapshots": [
+          {
+            "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
+            "query_start_utc": "2026-12-24T00:00:00Z",
+            "query_end_utc": "2026-12-25T00:00:00Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
+          }
+        ],
+        "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
+        "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
+      },
+      "criteria_status": "local_v5",
+      "qc_state": "pass",
+      "publishable": true,
+      "qc_complete": true,
+      "passing_periods_s": [
+        30,
+        50
+      ],
+      "local_criteria_v5": {
+        "policy_id": "realtime_local_criteria_v5",
+        "profile_sha256": "009e5de91322c4ed9de357b41187eaa48304800af33651a1ae67bc63e4802357",
+        "qc_state": "pass",
+        "source_science_unchanged": true,
+        "orbit_v4_grouping_applied": false
+      },
+      "mechanism": {
+        "schema_version": 1,
+        "status": "pending",
+        "diagnostic_only": true,
+        "physical_interpretation_allowed": false,
+        "caption_zh": "试验性机制解 · 诊断结果",
+        "reason": "no_exact_job"
+      },
+      "members": [
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0001",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T030_W012_ROUTEB_0002",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0003",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T050_W012_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        },
+        {
+          "id": "20261225T000000Z_20261224_T100_W012_ROUTEB_0004",
+          "batch": "20261225T000000Z"
+        }
+      ]
+    },
     {
       "id": "SWED_EVENT_V5_4a993810abc4f7af557e",
       "event_id": "SWED_EVENT_V5_4a993810abc4f7af557e",
@@ -106237,15 +107231,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-24T00:00:00Z",
             "query_end_utc": "2026-12-25T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:59:13Z",
-            "coverage_end_utc": "2026-12-24T21:59:13Z",
-            "sha256": "bd7ce9ead68b5eb13af9b53953df245e20fbfad082e1ce7975823623f61177b1"
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:59:13Z",
-        "last_attempted_at": "2026-12-24T21:59:13Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -106264,11 +107258,11 @@
       },
       "mechanism": {
         "schema_version": 1,
-        "status": "pending",
+        "status": "blocked",
         "diagnostic_only": true,
         "physical_interpretation_allowed": false,
         "caption_zh": "试验性机制解 · 诊断结果",
-        "reason": "no_exact_job"
+        "job_key": "85499e7b78502ac1a7d7f6f41c8755aae2762e63b1f0027d6fc850bd5b3502f1"
       },
       "members": [
         {
@@ -106577,15 +107571,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-24T00:00:00Z",
             "query_end_utc": "2026-12-25T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:59:13Z",
-            "coverage_end_utc": "2026-12-24T21:59:13Z",
-            "sha256": "bd7ce9ead68b5eb13af9b53953df245e20fbfad082e1ce7975823623f61177b1"
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:59:13Z",
-        "last_attempted_at": "2026-12-24T21:59:13Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -106830,15 +107824,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00%3A00%3A00Z&endtime=2026-12-25T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-24T00:00:00Z",
             "query_end_utc": "2026-12-25T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:59:13Z",
-            "coverage_end_utc": "2026-12-24T21:59:13Z",
-            "sha256": "bd7ce9ead68b5eb13af9b53953df245e20fbfad082e1ce7975823623f61177b1"
+            "retrieved_at": "2026-12-25T01:45:41Z",
+            "coverage_end_utc": "2026-12-25T00:00:00Z",
+            "sha256": "b366a0e090260cce690d8aadc8e06de72ac499a4feb5fffe3051730ddf453873"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:59:13Z",
-        "last_attempted_at": "2026-12-24T21:59:13Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -106967,15 +107961,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -107165,15 +108159,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -107426,15 +108420,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -107558,15 +108552,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -107665,15 +108659,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -107786,15 +108780,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23T00%3A00%3A00Z&endtime=2026-12-24T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-23T00:00:00Z",
             "query_end_utc": "2026-12-24T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-24T00:00:00Z",
-            "sha256": "6ff6251988acb5fc6f8c165386be8dd1917fe2f721dbcc5e13cfd4835b635b7d"
+            "sha256": "6925908022cb5d79a8f31942612f864393e709161266e5bccdd0f8afa6c99324"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -108122,15 +109116,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -108271,15 +109265,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -108782,15 +109776,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -108941,15 +109935,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -109202,15 +110196,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -109309,15 +110303,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22T00%3A00%3A00Z&endtime=2026-12-23T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-22T00:00:00Z",
             "query_end_utc": "2026-12-23T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-23T00:00:00Z",
-            "sha256": "cca1170f9f4fae9757f32f0ca2b55942b272ae2cb219e5670d9884b4360e9c30"
+            "sha256": "200e1865eac0dc8e86736ce6d5bf00ab6fb07252a29221ec9072b90093423ddf"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -109518,15 +110512,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -109669,15 +110663,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -109885,15 +110879,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -110054,15 +111048,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -110339,15 +111333,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -110451,15 +111445,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -110599,15 +111593,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21T00%3A00%3A00Z&endtime=2026-12-22T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-21T00:00:00Z",
             "query_end_utc": "2026-12-22T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-22T00:00:00Z",
-            "sha256": "3a7bdb5f801f7d2a48ac31d857073d5fcda65b99a93adb3cddf9126c4ccbce16"
+            "sha256": "35d482c9769f85f4160a062501a3c30976eae36ff2c4157fa57a3deff04de1b7"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -110743,15 +111737,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -110854,15 +111848,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -111076,15 +112070,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -111211,15 +112205,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -111439,15 +112433,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -111856,15 +112850,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -111985,15 +112979,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -112110,15 +113104,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20T00%3A00%3A00Z&endtime=2026-12-21T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-20T00:00:00Z",
             "query_end_utc": "2026-12-21T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-21T00:00:00Z",
-            "sha256": "a23181d03fd18303654d9978bed5ea5071185ffcb8347fa45af948cd6844cbad"
+            "sha256": "7e50080169599828e84c8aaab1a0f5d4893a4e7e671f1121318643c8c8ac0f1f"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -112670,15 +113664,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -113057,15 +114051,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -113161,15 +114155,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -113290,15 +114284,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -113515,15 +114509,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -113983,15 +114977,15 @@
             "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19T00%3A00%3A00Z&endtime=2026-12-20T00%3A00%3A00Z&orderby=time-asc&limit=20000&nodata=204",
             "query_start_utc": "2026-12-19T00:00:00Z",
             "query_end_utc": "2026-12-20T00:00:00Z",
-            "retrieved_at": "2026-12-24T21:42:57Z",
+            "retrieved_at": "2026-12-25T01:45:41Z",
             "coverage_end_utc": "2026-12-20T00:00:00Z",
-            "sha256": "c853ca708e455f21e2a3c6fbd985f32d6ab6b137870177fee9f904015375edb2"
+            "sha256": "e66c080de576cc7accb429af17516dc66c08fdfb9c49dad7827a82724b19b2bc"
           }
         ],
         "matching_config_sha256": "fc9ecd727aa5f02f5ffaefdbd661908d516a0e15eb707fd673b04309811e92f3",
         "matcher_sha256": "2028a68ae224eae23d060923045605be94d4cd95c02296900f7d657134875f6c",
-        "checked_at": "2026-12-24T21:42:57Z",
-        "last_attempted_at": "2026-12-24T21:42:57Z"
+        "checked_at": "2026-12-25T01:45:41Z",
+        "last_attempted_at": "2026-12-25T01:45:41Z"
       },
       "criteria_status": "local_v5",
       "qc_state": "pass",
@@ -114111,7 +115105,7 @@
         "time_delta_s": 7.922,
         "distance_km": 55.037,
         "best_broad_id": "us7000u76p",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -114264,7 +115258,7 @@
         "time_delta_s": 3.794,
         "distance_km": 118.638,
         "best_broad_id": "us7000u76d",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -114380,7 +115374,7 @@
         "time_delta_s": 4.305,
         "distance_km": 51.155,
         "best_broad_id": "us7000u75e",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -114586,7 +115580,7 @@
         "time_delta_s": 3.218,
         "distance_km": 28.878,
         "best_broad_id": "us7000u6ya",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -114723,7 +115717,7 @@
         "time_delta_s": 18.635,
         "distance_km": 37.041,
         "best_broad_id": "us7000u6y7",
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
@@ -114941,7 +115935,7 @@
         "time_delta_s": null,
         "distance_km": null,
         "best_broad_id": null,
-        "query_status": "complete",
+        "query_status": "historical_snapshot",
         "scope": {
           "strict_time_tolerance_s": 120.0,
           "strict_distance_tolerance_km": 200.0,
